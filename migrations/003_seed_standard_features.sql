@@ -2819,6 +2819,20 @@ VALUES (
 );
 INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
 VALUES (
+  'slash-plugin-authoring',
+  '/plugin-authoring',
+  'slash-command',
+  'mod（プラグイン）作成を支援する組み込みスキル',
+  'mod の作成を支援する組み込みスキル。mod が動作した後に共有の手伝いを一度だけ提案し、公開/非公開の確認、鍵情報のスキャン、他の人が導入するためのインストールコマンドの提示と README への記載を行う（v2.1.290〜317で改善）。',
+  '[{"title": "スキル起動", "code": "/plugin-authoring"}]',
+  '[{"label": "📘 公式ドキュメント", "url": "https://code.claude.com/docs/en/commands"}]',
+  3,
+  'free',
+  '["slash-plugin", "skill-overview"]',
+  '/plugin-authoring mod（プラグイン）作成を支援する組み込みスキル mod の作成を支援する組み込みスキル。mod が動作した後に共有の手伝いを一度だけ提案し、公開/非公開の確認、鍵情報のスキャン、他の人が導入するためのインストールコマンドの提示と readme への記載を行う（v2.1.290〜317で改善）。'
+);
+INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
+VALUES (
   'misc-fast-mode',
   'Fast Mode',
   'setting',

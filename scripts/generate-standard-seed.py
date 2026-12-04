@@ -1768,6 +1768,15 @@ FEATURES = [
         "links": [], "difficulty": 1, "tier": "free", "related": [],
     },
     {
+        "id": "slash-plugin-authoring", "name": "/plugin-authoring", "category": "slash-command",
+        "summary_ja": "mod（プラグイン）作成を支援する組み込みスキル",
+        "description_ja": "mod の作成を支援する組み込みスキル。mod が動作した後に共有の手伝いを一度だけ提案し、公開/非公開の確認、鍵情報のスキャン、他の人が導入するためのインストールコマンドの提示と README への記載を行う（v2.1.290〜317で改善）。",
+        "examples": [
+            {"title": "スキル起動", "code": "/plugin-authoring"},
+        ],
+        "links": [], "difficulty": 3, "tier": "free", "related": ["slash-plugin", "skill-overview"],
+    },
+    {
         "id": "misc-fast-mode", "name": "Fast Mode", "category": "setting",
         "summary_ja": "高速応答モード",
         "description_ja": "/fast コマンドで Opus 4.6 ベースの高速応答に切替。Opus 4.6 でのみ利用可能。",
