@@ -2833,6 +2833,20 @@ VALUES (
 );
 INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
 VALUES (
+  'slash-changelog',
+  '/changelog',
+  'slash-command',
+  '前回更新以降の変更点を検索付きで表示',
+  '前回のアップデート以降の変更点（what''s new）を表示し、内容を検索できるコマンド。v2.1.345 で /release-notes から /changelog に名称変更された。旧名 /release-notes も引き続き動作する。',
+  '[{"title": "変更点を表示", "code": "/changelog"}]',
+  '[{"label": "📘 公式ドキュメント", "url": "https://code.claude.com/docs/en/commands"}]',
+  1,
+  'free',
+  '["slash-release-notes"]',
+  '/changelog 前回更新以降の変更点を検索付きで表示 前回のアップデート以降の変更点（what''s new）を表示し、内容を検索できるコマンド。v2.1.345 で /release-notes から /changelog に名称変更された。旧名 /release-notes も引き続き動作する。'
+);
+INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
+VALUES (
   'misc-fast-mode',
   'Fast Mode',
   'setting',

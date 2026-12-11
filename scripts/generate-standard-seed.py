@@ -1777,6 +1777,15 @@ FEATURES = [
         "links": [], "difficulty": 3, "tier": "free", "related": ["slash-plugin", "skill-overview"],
     },
     {
+        "id": "slash-changelog", "name": "/changelog", "category": "slash-command",
+        "summary_ja": "前回更新以降の変更点を検索付きで表示",
+        "description_ja": "前回のアップデート以降の変更点（what's new）を表示し、内容を検索できるコマンド。v2.1.345 で /release-notes から /changelog に名称変更された。旧名 /release-notes も引き続き動作する。",
+        "examples": [
+            {"title": "変更点を表示", "code": "/changelog"},
+        ],
+        "links": [], "difficulty": 1, "tier": "free", "related": ["slash-release-notes"],
+    },
+    {
         "id": "misc-fast-mode", "name": "Fast Mode", "category": "setting",
         "summary_ja": "高速応答モード",
         "description_ja": "/fast コマンドで Opus 4.6 ベースの高速応答に切替。Opus 4.6 でのみ利用可能。",
