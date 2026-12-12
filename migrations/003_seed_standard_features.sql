@@ -2847,6 +2847,34 @@ VALUES (
 );
 INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
 VALUES (
+  'slash-access',
+  '/access',
+  'slash-command',
+  '所属する認証プログラムを確認する',
+  'claude.ai アカウントが参加している認証（verification）プログラムを表示するコマンド。CHANGELOG では Cyber Verification Program がその例として挙げられている。',
+  '[{"title": "参加プログラムを確認", "code": "/access"}]',
+  '[{"label": "📘 公式ドキュメント", "url": "https://code.claude.com/docs/en/commands"}]',
+  1,
+  'free',
+  '["slash-login", "slash-status"]',
+  '/access 所属する認証プログラムを確認する claude.ai アカウントが参加している認証（verification）プログラムを表示するコマンド。changelog では cyber verification program がその例として挙げられている。'
+);
+INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
+VALUES (
+  'slash-import',
+  '/import',
+  'slash-command',
+  '/import コマンド（CLAUDE.md に関与）',
+  'CHANGELOG には、UTF-8 以外で保存された既存の CLAUDE.md を /import が破壊してしまう不具合が修正されたとの記載のみがある。コマンドの詳細な仕様は CHANGELOG に記載されていない。',
+  '[{"title": "import を実行", "code": "/import"}]',
+  '[{"label": "📘 公式ドキュメント", "url": "https://code.claude.com/docs/en/commands"}]',
+  2,
+  'free',
+  '["slash-memory", "slash-init"]',
+  '/import /import コマンド（claude.md に関与） changelog には、utf-8 以外で保存された既存の claude.md を /import が破壊してしまう不具合が修正されたとの記載のみがある。コマンドの詳細な仕様は changelog に記載されていない。'
+);
+INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
+VALUES (
   'misc-fast-mode',
   'Fast Mode',
   'setting',

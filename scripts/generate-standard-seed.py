@@ -1786,6 +1786,24 @@ FEATURES = [
         "links": [], "difficulty": 1, "tier": "free", "related": ["slash-release-notes"],
     },
     {
+        "id": "slash-access", "name": "/access", "category": "slash-command",
+        "summary_ja": "所属する認証プログラムを確認する",
+        "description_ja": "claude.ai アカウントが参加している認証（verification）プログラムを表示するコマンド。CHANGELOG では Cyber Verification Program がその例として挙げられている。",
+        "examples": [
+            {"title": "参加プログラムを確認", "code": "/access"},
+        ],
+        "links": [], "difficulty": 1, "tier": "free", "related": ["slash-login", "slash-status"],
+    },
+    {
+        "id": "slash-import", "name": "/import", "category": "slash-command",
+        "summary_ja": "/import コマンド（CLAUDE.md に関与）",
+        "description_ja": "CHANGELOG には、UTF-8 以外で保存された既存の CLAUDE.md を /import が破壊してしまう不具合が修正されたとの記載のみがある。コマンドの詳細な仕様は CHANGELOG に記載されていない。",
+        "examples": [
+            {"title": "import を実行", "code": "/import"},
+        ],
+        "links": [], "difficulty": 2, "tier": "free", "related": ["slash-memory", "slash-init"],
+    },
+    {
         "id": "misc-fast-mode", "name": "Fast Mode", "category": "setting",
         "summary_ja": "高速応答モード",
         "description_ja": "/fast コマンドで Opus 4.6 ベースの高速応答に切替。Opus 4.6 でのみ利用可能。",
