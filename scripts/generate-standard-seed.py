@@ -1804,6 +1804,15 @@ FEATURES = [
         "links": [], "difficulty": 2, "tier": "free", "related": ["slash-memory", "slash-init"],
     },
     {
+        "id": "slash-eval-builder", "name": "/eval-builder", "category": "slash-command",
+        "summary_ja": "過去のPRで /code-review を検証する（ベータ）",
+        "description_ja": "v2.1.347で追加。有料Claudeプランでベータ提供。過去のプルリクエストを使って /code-review を試し、REVIEW.md を変更するとレビューの結果が改善するかどうかを確認できる。",
+        "examples": [
+            {"title": "評価ビルダーを起動", "code": "/eval-builder"},
+        ],
+        "links": [], "difficulty": 3, "tier": "free", "related": ["slash-code-review", "slash-review"],
+    },
+    {
         "id": "misc-fast-mode", "name": "Fast Mode", "category": "setting",
         "summary_ja": "高速応答モード",
         "description_ja": "/fast コマンドで Opus 4.6 ベースの高速応答に切替。Opus 4.6 でのみ利用可能。",

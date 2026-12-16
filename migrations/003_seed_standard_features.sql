@@ -2875,6 +2875,20 @@ VALUES (
 );
 INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
 VALUES (
+  'slash-eval-builder',
+  '/eval-builder',
+  'slash-command',
+  '過去のPRで /code-review を検証する（ベータ）',
+  'v2.1.347で追加。有料Claudeプランでベータ提供。過去のプルリクエストを使って /code-review を試し、REVIEW.md を変更するとレビューの結果が改善するかどうかを確認できる。',
+  '[{"title": "評価ビルダーを起動", "code": "/eval-builder"}]',
+  '[{"label": "📘 公式ドキュメント", "url": "https://code.claude.com/docs/en/commands"}]',
+  3,
+  'free',
+  '["slash-code-review", "slash-review"]',
+  '/eval-builder 過去のprで /code-review を検証する（ベータ） v2.1.347で追加。有料claudeプランでベータ提供。過去のプルリクエストを使って /code-review を試し、review.md を変更するとレビューの結果が改善するかどうかを確認できる。'
+);
+INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
+VALUES (
   'misc-fast-mode',
   'Fast Mode',
   'setting',
