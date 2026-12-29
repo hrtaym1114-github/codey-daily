@@ -953,6 +953,15 @@ FEATURES = [
         "links": [], "difficulty": 2, "tier": "free", "related": ["slash-rewind"],
     },
     {
+        "id": "slash-run-skill-generator", "name": "/run-skill-generator", "category": "slash-command",
+        "summary_ja": "アプリの run skill を生成するコマンド",
+        "description_ja": "アプリの起動方法を記した run skill を扱うコマンド。v2.1.353で、モノレポのルートから起動した際にアプリが既に持つ run skill を見落とす問題が修正された。モノレポでも既存の run skill が認識される。",
+        "examples": [
+            {"title": "run skill の生成", "code": "/run-skill-generator"},
+        ],
+        "links": [], "difficulty": 2, "tier": "free", "related": ["slash-skills"],
+    },
+    {
         "id": "slash-cd", "name": "/cd", "category": "slash-command",
         "summary_ja": "セッションの作業ディレクトリを変更",
         "description_ja": "セッションを再起動せずに作業ディレクトリを変更する（v2.1.169追加）。プロンプトキャッシュを壊さずにディレクトリを移動できるため、キャッシュを保持したまま別のプロジェクトディレクトリに切り替えられる。",

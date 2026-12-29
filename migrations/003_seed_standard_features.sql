@@ -1405,6 +1405,20 @@ VALUES (
 );
 INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
 VALUES (
+  'slash-run-skill-generator',
+  '/run-skill-generator',
+  'slash-command',
+  'アプリの run skill を生成するコマンド',
+  'アプリの起動方法を記した run skill を扱うコマンド。v2.1.353で、モノレポのルートから起動した際にアプリが既に持つ run skill を見落とす問題が修正された。モノレポでも既存の run skill が認識される。',
+  '[{"title": "run skill の生成", "code": "/run-skill-generator"}]',
+  '[{"label": "📘 公式ドキュメント", "url": "https://code.claude.com/docs/en/commands"}]',
+  2,
+  'free',
+  '["slash-skills"]',
+  '/run-skill-generator アプリの run skill を生成するコマンド アプリの起動方法を記した run skill を扱うコマンド。v2.1.353で、モノレポのルートから起動した際にアプリが既に持つ run skill を見落とす問題が修正された。モノレポでも既存の run skill が認識される。'
+);
+INSERT INTO features (id, name, category, summary_ja, description_ja, examples, links, difficulty, tier, related, search_text)
+VALUES (
   'slash-cd',
   '/cd',
   'slash-command',
